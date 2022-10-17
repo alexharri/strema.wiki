@@ -11,3 +11,4 @@
  - Support complex or niche validation rules. Users are responsible for validating incoming data.
  - Enforce the presence of fields in incoming data.
  - Support validating non-JSON values such as `Map`, `Set`, `Date`.
+ - Transform or convert incoming data via rules such as `uppercase` or `precision`.
